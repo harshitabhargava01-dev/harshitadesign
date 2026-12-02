@@ -371,6 +371,7 @@
     setTimeout(function(){
       i++;
       if(i < SEQ.length){ next(); return; }
+      if(THUMB) return;                         // thumbnail plays once and holds on the final frame
       // fade to white, reset everything behind it in one go, then fade back in on the first frame
       whiteout.classList.add("on");
       setTimeout(function(){
