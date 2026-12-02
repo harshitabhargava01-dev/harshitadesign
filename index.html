@@ -334,6 +334,7 @@
 
   /* TB case study row: same overview carousel, opening on its thumbnail */
   .project-art--tb .slide--cover{ background:#1A9C9C; }
+  .slide--cover .cover-anim{ display:block; width:100%; height:100%; border:0; pointer-events:none; }
   .project-art--tb .deck-frame.is-cover{ background:#1A9C9C; }
   .project-art--tb .slide .slide-context{ font-size:1.333cqw; font-style:italic; color:#454545; }
   .project-art--tb .slide ul{ margin:0; padding-left:1.2em; }
@@ -465,7 +466,7 @@
               <button type="button" class="deck-nav deck-nav--next" id="homeTbDeckNext" aria-label="Next slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button>
               <div class="deck-slides">
               <div class="slide slide--cover active" aria-roledescription="slide" aria-label="Cover">
-                <div class="slide-canvas"><img src="images/case-study-1/case-study-1-thumbnail.png" alt="Case study cover: hardware kit and qTrack digital product screens for the TB Screening Camp project" /></div>
+                <div class="slide-canvas"><iframe class="cover-anim" src="tb-setup-animation-thumb.html#thumb" title="Animation: the Qure Kit is unpacked and the qTrack setup connects, ending with the phone ready to register patients" tabindex="-1"></iframe></div>
               </div>
               <div class="slide" aria-roledescription="slide" aria-label="1 of 11">
                 <div class="slide-canvas">
